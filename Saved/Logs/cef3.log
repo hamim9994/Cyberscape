@@ -1,0 +1,15 @@
+[5024:14500:1227/175736.658:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[5024:14500:1227/175737.119:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[6908:8908:1227/175739.894:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3366A203A924B12BB42C9227B837F8B7 will be ignored
+[5024:9516:1227/175839.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[5024:14500:1227/175839.274:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[5024:14500:1227/175839.275:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[5024:14500:1227/175839.276:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[5024:14500:1227/175839.276:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[5024:14500:1227/175839.281:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[5024:14500:1227/175839.281:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[5024:14500:1227/175839.281:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[5024:14500:1227/175839.281:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[5024:14500:1227/175841.808:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[5024:14500:1227/175841.808:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[5024:14500:1227/182330.903:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

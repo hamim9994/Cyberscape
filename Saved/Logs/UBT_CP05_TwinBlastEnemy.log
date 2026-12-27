@@ -1,0 +1,109 @@
+Log started at 12/27/2026 20:11:50 (2026-12-27T14:11:50Z)
+No project argument provided while trying to parse Project File. Attempting fallback parsing to attempt to find a Project File.
+Resolved project argument D:\Hamim\project\final_yearproject\cycberscaper\cycberscaper.uproject to D:\Hamim\project\final_yearproject\cycberscaper\cycberscaper.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\hamim\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\hamim\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\hamim\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\Hamim\project\final_yearproject\cycberscaper\Intermediate\Build\XmlConfigCache.bin): C:\Users\hamim\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\Hamim\project\final_yearproject\cycberscaper\Intermediate\Build\XmlConfigCache.bin): D:\Hamim\project\final_yearproject\cycberscaper\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from cache (D:\Hamim\project\final_yearproject\cycberscaper\Intermediate\Build\XmlConfigCache.bin): C:\Users\hamim\AppData\Local\UnrealEngine\Intermediate\Build\UnrealBuildTool.Env.BuildConfiguration.xml
+Log file: D:\Hamim\project\final_yearproject\cycberscaper\Saved\Logs\UBT_CP05_TwinBlastEnemy.log
+
+Setting temp directory to 'C:\Users\hamim\AppData\Local\Temp\UnrealBuildTool\3b294776'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+Command line: D:\Game\unreale\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll cycberscaperEditor Win64 Development D:\Hamim\project\final_yearproject\cycberscaper\cycberscaper.uproject -WaitMutex -Log=D:\Hamim\project\final_yearproject\cycberscaper\Saved\Logs\UBT_CP05_TwinBlastEnemy.log
+Determining max actions to execute in parallel (6 physical cores, 12 logical cores)
+  Executing up to 6 processes, one per physical core
+  Requested 1.5 GB memory per action, 3.99 GB available: limiting max parallel actions to 2
+Using 'git status' to determine working set for adaptive non-unity build (D:\Hamim\project\final_yearproject\cycberscaper).
+UbaStorageServer - Database loaded from C:\ProgramData\Epic\UnrealBuildAccelerator\cas\casdb (v32) in <1ms (contained 0 entries estimated to 0b)
+UbaServer - Listening on 0.0.0.0:1345
+Skipping D:\Game\unreale\UE_5.8\Engine\Intermediate\Build\BuildRules\UE5Rules.dll: File is installed
+Skipping D:\Game\unreale\UE_5.8\Engine\Intermediate\Build\BuildRules\UE5ProgramRules.dll: File is installed
+Building UnrealEditor - cycberscaperEditor - Win64 - Development
+Generated code is up to date.
+Checking for live coding mutex: Global\LiveCoding_D++Game+unreale+UE_5.8+Engine+Binaries+Win64+UnrealEditor.exe
+Building cycberscaperEditor...
+===== Toolchain Information =====
+Using ISPC compiler (D:\Game\unreale\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35230 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 6 physical cores, 12 logical cores
+  Memory 15.34 GB physical, 26.64 GB/30.72 GB committed
+  UBA Storage capacity 40 GB
+  UBA RootDir C:\ProgramData\Epic\UnrealBuildAccelerator
+Cache bucket 2273964621 used. Action: Compile [x64] Module.cycberscaper.cpp ()
+Cache bucket 416513229 used. Action: Link [x64] UnrealEditor-cycberscaper.dll ()
+All processes queued
+[1/4] Compile [x64] Module.cycberscaper.cpp
+[2/4] Link [x64] UnrealEditor-cycberscaper.dll
+[3/4] Link [x64] UnrealEditor-cycberscaper.lib
+[4/4] WriteMetadata cycberscaperEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 22.60 seconds
+Output binary: D:\Game\unreale\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+UbaStorageServer - Database saved in 1ms (0 file entries, 0 cas entries. deleted 0 dropped cas files)
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Timeline:
+[  0.000]  +0.826 Main
+   0.026          [  0.026]  +0.174 Apply XmlConfig
+   0.036             0.036          [  0.010]  +0.015 Find target files
+   0.215          [  0.215]  +0.116 AddTelemetry
+   0.357          [  0.357]  +0.468 RegisterPlatforms
+[  0.873]  +0.039 ParseCommandLine
+[  1.006]  +0.224 LoadMakefile
+   1.070          [  0.064]  +0.061 EngineRulesPlugins
+   1.137          [  0.131]  +0.015 EngineRulesFetchDirs
+   1.166          [  0.160]  +0.016 EngineRulesAssembly
+   1.182          [  0.176]  +0.001 ProgramRulesAssembly
+   1.184          [  0.178]  +0.005 ProjectRulesAssembly
+   1.189          [  0.183]  +0.376 CreateTargetRules
+   1.243             0.237          [  0.053]  +0.000 FindPlugins
+   1.263             0.257          [  0.073]  +0.047 MakefileValid
+   1.310             0.304          [  0.120]  +0.255 <unknown>
+[  1.230]  +0.443 <unknown>
+[  1.674]  +0.004 CppDependencyCache
+[  1.702]  +0.107 cycberscaperEditor Win64 Development
+[  1.812]  +0.035 UHTWait
+   1.814          [  0.001]  +0.031 UHTManifest
+   1.846          [  0.033]  +0.037 UHTTimestamps
+[  1.886]  +0.007 CppDependencyCache
+[  1.893]  +0.123 Preparing ActionGraph
+   1.926          [  0.032]  +0.010 LinkActions
+   1.936             0.042          [  0.010]  +0.000 DetectActionGraphCycles
+   1.937          [  0.043]  +0.000 GatherPrerequisiteActions
+   1.940          [  0.046]  +0.000 CppDependencyCacheWait
+   1.941          [  0.047]  +0.050 GatherOutdatedActions
+   1.996          [  0.102]  +0.014 LinkActions
+   1.996             0.102          [  0.000]  +0.000 DetectActionGraphCycles
+   2.013          [  0.119]  +0.000 DeleteOutdatedProducedItems
+   2.014          [  0.120]  +0.001 SaveActionHistory
+   2.017          [  0.123]  +0.000 CreateDirectoriesForProducedItems
+[  2.039]  +0.135 GarbageCollect
+[  2.174] +22.466 <unknown>
+[ 24.641]  +0.000 Deploying targets
+[ 24.645]  +0.000 DisconnectCache
+[ 24.651]  +0.021 SaveCasTable
+[ 24.678]  +0.125 Saving caches
+[ 24.806]  +0.005 TelemetryService.FlushEvents
+[ 24.813]
+
+Result: Succeeded
+Total execution time: 24.81 seconds
